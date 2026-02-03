@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<title>✨ Magia Disney ✨</title>
+
+<style>
+html, body {
+margin: 0;
+padding: 0;
+height: 100%;
+}
+
+body {
+font-family: "Georgia", serif;
+display: flex;
+justify-content: center;
+align-items: center;
+background-image: url("https://images7.alphacoders.com/121/thumb-1920-1216965.jpg");
+background-size: cover;
+background-position: center;
+background-repeat: no-repeat;
+}
+
+/* box centrale */
+.container {
+background: rgba(0, 0, 0, 0.55);
+backdrop-filter: blur(8px);
+padding: 45px 35px;
+border-radius: 30px;
+text-align: center;
+max-width: 380px;
+width: 88%;
+color: #fff;
+box-shadow: 0 0 40px rgba(0, 0, 0, 0.7);
+}
+
+/* titolo */
+h1 {
+margin: 0 0 18px;
+font-size: 2.4em;
+color: #ffd700;
+}
+
+/* testo */
+p {
+font-size: 1.15em;
+line-height: 1.5;
+margin-bottom: 32px;
+}
+
+/* bottone */
+button {
+font-size: 1.1em;
+padding: 15px 38px;
+border: none;
+border-radius: 45px;
+background: linear-gradient(90deg, #ffd700, #ffb6c1);
+color: #2b0a40;
+cursor: pointer;
+box-shadow: 0 0 30px rgba(255, 215, 0, 0.8);
+transition: transform 0.25s, box-shadow 0.25s;
+}
+
+button:hover {
+transform: scale(1.1);
+box-shadow: 0 0 45px rgba(255, 215, 0, 1);
+}
+</style>
+
+</head>
+<body>
+
+<div class="container">
+<h1>✨ Benvenuta, Principessa ✨</h1>
+
+<p>
+Chiudi gli occhi…<br>
+la magia sta per iniziare ✨
+</p>
+
+<button onclick="document.getElementById('music').play()">
+🎶 Ascolta la magia
+</button>
+
+<audio id="music">
+<source src="https://drive.google.com/uc?export=download&id=1qqgin_5YAp8Y4-kB8t5qD1b1fbBUsT5f" type="audio/mpeg">
+</audio>
+</div>
+
+</body>
+</html>
+
+
+
+
+
